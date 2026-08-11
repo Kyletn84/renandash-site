@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Ren & Ash Home Co. — shared stylesheet
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap');
+
+:root {
+  --color-navy: #0a1f36;
+  --color-navy-light: #13314f;
+  --color-burnt-orange: #c1440e;
+  --color-burnt-orange-light: #d9581f;
+  --color-white: #ffffff;
+  --color-off-white: #f7f5f2;
+  --color-text: #1c1c1c;
+  --color-text-muted: #5a5a5a;
+
+  --font-heading: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Barlow', 'Segoe UI', Arial, sans-serif;
+
+  --max-width: 1200px;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-off-white);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 0.5em;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+a {
+  color: var(--color-burnt-orange);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: var(--color-burnt-orange-light);
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   Site header / nav
+   ========================================================================== */
+
+.site-header {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.site-header__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.site-logo__text {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.site-logo__name {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-white);
+  letter-spacing: 0.03em;
+}
+
+.site-logo__tagline {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-burnt-orange-light);
+  letter-spacing: 0.08em;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.main-nav a {
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.main-nav a:hover,
+.main-nav a:focus,
+.main-nav a[aria-current="page"] {
+  color: var(--color-burnt-orange-light);
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   Site footer
+   ========================================================================== */
+
+.site-footer {
+  background-color: var(--color-navy);
+  color: var(--color-off-white);
+  margin-top: 3rem;
+}
+
+.site-footer__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.site-footer h2 {
+  color: var(--color-burnt-orange-light);
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.site-footer a {
+  color: var(--color-off-white);
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: var(--color-burnt-orange-light);
+}
+
+.service-area__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  font-size: 0.9rem;
+  color: var(--color-off-white);
+}
+
+.site-footer__bottom {
+  border-top: 1px solid var(--color-navy-light);
+  text-align: center;
+  padding: 1rem 1.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
