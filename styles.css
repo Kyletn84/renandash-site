@@ -103,7 +103,7 @@ ul {
 }
 
 .site-logo__img {
-  height: 52px;
+  height: 76px;
   width: auto;
 }
 
@@ -115,7 +115,7 @@ ul {
 
 .site-logo__name {
   display: block;
-  font-size: 1.5rem;
+  font-size: 2rem;
   font-weight: 700;
   color: var(--color-white);
   letter-spacing: 0.03em;
@@ -123,7 +123,7 @@ ul {
 
 .site-logo__tagline {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--color-burnt-orange-light);
   letter-spacing: 0.08em;
@@ -156,7 +156,6 @@ ul {
 .site-footer {
   background-color: var(--color-navy);
   color: var(--color-off-white);
-  margin-top: 3rem;
 }
 
 .site-footer__inner {
@@ -197,4 +196,289 @@ ul {
   padding: 1rem 1.5rem;
   font-size: 0.85rem;
   color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+
+.btn {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.85rem 1.75rem;
+  border-radius: 4px;
+  border: 2px solid transparent;
+}
+
+.btn--primary {
+  background-color: var(--color-burnt-orange);
+  color: var(--color-white);
+}
+
+.btn--primary:hover,
+.btn--primary:focus {
+  background-color: var(--color-burnt-orange-light);
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.btn--outline {
+  background-color: transparent;
+  border-color: var(--color-white);
+  color: var(--color-white);
+}
+
+.btn--outline:hover,
+.btn--outline:focus {
+  background-color: var(--color-white);
+  color: var(--color-navy);
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   Homepage sections
+   ========================================================================== */
+
+.section-title {
+  text-align: center;
+}
+
+.section-intro {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 2.5rem;
+  color: var(--color-text-muted);
+}
+
+/* Hero */
+
+.hero {
+  position: relative;
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  padding: 4.5rem 1.5rem 6.5rem;
+  text-align: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 50px;
+  background-color: var(--color-off-white);
+  clip-path: polygon(0 100%, 100% 0, 100% 100%);
+}
+
+.hero__inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.hero__title {
+  color: var(--color-white);
+  font-size: 2.5rem;
+  margin-bottom: 0.6em;
+}
+
+.hero__subtitle {
+  font-size: 1.15rem;
+  color: var(--color-off-white);
+  margin-bottom: 2rem;
+}
+
+.hero__ctas {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Trust bar */
+
+.trust-bar {
+  background-color: var(--color-off-white);
+  padding: 0.5rem 1.5rem 3rem;
+}
+
+.trust-bar__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem;
+}
+
+.trust-item__title {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-burnt-orange);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.trust-item__desc {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+/* Services */
+
+.services {
+  background-color: var(--color-off-white);
+  padding: 1rem 1.5rem 4rem;
+}
+
+.services__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.service-card {
+  background-color: var(--color-white);
+  border-top: 3px solid var(--color-burnt-orange);
+  border-radius: 4px;
+  padding: 1.1rem 1.25rem;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-navy);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  box-shadow: 0 1px 3px rgba(10, 31, 54, 0.08);
+}
+
+/* About */
+
+.about {
+  position: relative;
+  background-color: var(--color-navy);
+  color: var(--color-off-white);
+  padding: 4rem 1.5rem;
+}
+
+.about__inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.about .section-title {
+  color: var(--color-white);
+}
+
+.about__excerpt {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.about__full {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--color-navy-light);
+  padding-top: 1.25rem;
+}
+
+.about__full summary {
+  cursor: pointer;
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-burnt-orange-light);
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.about__full p {
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+/* CTA band */
+
+.cta-band {
+  background-color: var(--color-burnt-orange);
+  color: var(--color-white);
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+}
+
+.cta-band__title {
+  color: var(--color-white);
+}
+
+.cta-band__desc {
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+.cta-band .btn--outline {
+  border-color: var(--color-white);
+}
+
+.cta-band__review {
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+}
+
+.cta-band__review a {
+  color: var(--color-white);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.cta-band__review a:hover,
+.cta-band__review a:focus {
+  color: var(--color-navy);
+}
+
+.cta-band__btn-primary {
+  background-color: var(--color-navy);
+}
+
+.cta-band__btn-primary:hover,
+.cta-band__btn-primary:focus {
+  background-color: var(--color-navy-light);
+  color: var(--color-white);
+}
+
+/* Review button (footer) */
+
+.btn--review {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  background-color: transparent;
+  border-color: var(--color-burnt-orange-light);
+  color: var(--color-burnt-orange-light);
+}
+
+.btn--review:hover,
+.btn--review:focus {
+  background-color: var(--color-burnt-orange-light);
+  color: var(--color-navy);
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .hero__title {
+    font-size: 1.9rem;
+  }
 }
