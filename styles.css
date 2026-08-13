@@ -411,6 +411,73 @@ ul {
   line-height: 1.6;
 }
 
+.btn--outline-dark {
+  background-color: transparent;
+  border-color: var(--color-navy);
+  color: var(--color-navy);
+}
+
+.btn--outline-dark:hover,
+.btn--outline-dark:focus {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+/* Coming soon (gallery) */
+
+.coming-soon {
+  background-color: var(--color-off-white);
+  padding: 1rem 1.5rem 4.5rem;
+  text-align: center;
+}
+
+.coming-soon__inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.coming-soon__icon {
+  width: 64px;
+  height: 64px;
+  color: var(--color-burnt-orange);
+  margin: 0 auto 1.5rem;
+  display: block;
+}
+
+.coming-soon__desc {
+  color: var(--color-text-muted);
+  margin-bottom: 2rem;
+}
+
+/* Contact details */
+
+.contact-details {
+  background-color: var(--color-off-white);
+  padding: 1rem 1.5rem 4rem;
+}
+
+.contact-details__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2.5rem;
+}
+
+.contact-details__block p {
+  margin: 0 0 0.4rem;
+}
+
+.contact-details__note {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.contact-details__block .btn--review {
+  margin-top: 0.5rem;
+}
+
 /* CTA band */
 
 .cta-band {
