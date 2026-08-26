@@ -57,6 +57,13 @@
       </div>
     </section>
 
+    <section class="quote-request">
+      <div class="quote-request__inner">
+        <h2>Request a Quote</h2>
+        <iframe id="app-handymanchampion.com-Request" class="quote-request__iframe" title="Request a Quote form" src="https://app.handymanchampion.com/req_6a84c74b10be4cc6365864ca/frame"></iframe>
+      </div>
+    </section>
+
     <section class="contact-details">
       <div class="contact-details__inner">
         <div class="contact-details__block">
@@ -121,6 +128,16 @@
       <p>&copy; 2026 Ren &amp; Ash Home Co. All rights reserved.</p>
     </div>
   </footer>
+
+  <script>
+    window.addEventListener('message', function (event) {
+      if (event.origin !== 'https://app.handymanchampion.com') return;
+      var iframe = document.getElementById('app-handymanchampion.com-Request');
+      if (iframe && event.data && event.data.frameHeight) {
+        iframe.style.height = event.data.frameHeight + 'px';
+      }
+    });
+  </script>
 
 </body>
 </html>

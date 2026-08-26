@@ -450,6 +450,29 @@ ul {
   margin-bottom: 2rem;
 }
 
+/* Quote request */
+
+.quote-request {
+  padding: 1rem 1.5rem 3rem;
+}
+
+.quote-request__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.quote-request__inner h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.quote-request__iframe {
+  display: block;
+  width: 100%;
+  min-height: 600px;
+  border: none;
+}
+
 /* Contact details */
 
 .contact-details {
