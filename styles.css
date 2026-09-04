@@ -486,7 +486,7 @@ a.service-card:focus {
 /* Service area map */
 
 .service-map {
-  padding: 1rem 1.5rem 3rem;
+  padding: 3rem 1.5rem;
 }
 
 .service-map__inner {
