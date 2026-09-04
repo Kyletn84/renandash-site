@@ -483,6 +483,26 @@ a.service-card:focus {
   border: none;
 }
 
+/* Service area map */
+
+.service-map {
+  padding: 1rem 1.5rem 3rem;
+}
+
+.service-map__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.service-map__iframe {
+  display: block;
+  width: 100%;
+  min-height: 420px;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(10, 31, 54, 0.12);
+}
+
 /* Contact details */
 
 .contact-details {
