@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "renandash-dev",
+      "runtimeExecutable": "C:\\Users\\novak\\AppData\\Local\\nodejs-portable\\node-v22.14.0-win-x64\\node.exe",
+      "runtimeArgs": ["C:\\Users\\novak\\RenAndAshSite\\node_modules\\@11ty\\eleventy\\cmd.js", "--serve", "--port=8081"],
+      "port": 8081
+    }
+  ]
+}

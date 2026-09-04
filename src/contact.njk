@@ -1,0 +1,75 @@
+---
+layout: base.njk
+title: "Contact | Ren & Ash Home Co."
+description: "Request a free estimate from Ren & Ash Home Co. Call, email, or fill out our online quote form. Serving Green Bay, WI and Northeast Wisconsin."
+permalink: /contact/
+breadcrumbs:
+  - name: Home
+    url: /
+  - name: Contact
+    url: /contact/
+extraScript: |
+  <script>
+    window.addEventListener('message', function (event) {
+      if (event.origin !== 'https://app.handymanchampion.com') return;
+      var iframe = document.getElementById('app-handymanchampion.com-Request');
+      if (iframe && event.data && event.data.frameHeight) {
+        iframe.style.height = event.data.frameHeight + 'px';
+      }
+    });
+  </script>
+---
+    <section class="hero">
+      <div class="hero__inner">
+        <h1 class="hero__title">Request a Free Estimate</h1>
+        <p class="hero__subtitle">Call, email, or reach out below and we'll follow up to schedule your estimate.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
+          <a class="btn btn--outline" href="mailto:{{ site.email }}">Email Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="trust-bar__inner">
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.licenseTitle }}</span>
+          <span class="trust-item__desc">{{ site.licenseDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
+          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">Free Estimates</span>
+          <span class="trust-item__desc">When a site visit isn't needed</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-request">
+      <div class="quote-request__inner">
+        <h2>Request a Quote</h2>
+        <iframe id="app-handymanchampion.com-Request" class="quote-request__iframe" title="Request a Quote form" src="https://app.handymanchampion.com/req_6a84c74b10be4cc6365864ca/frame"></iframe>
+      </div>
+    </section>
+
+    <section class="contact-details">
+      <div class="contact-details__inner">
+        <div class="contact-details__block">
+          <h2>Hours</h2>
+          <p>{{ site.hours }}</p>
+          <p class="contact-details__note">{{ site.hoursNote }}</p>
+        </div>
+        <div class="contact-details__block">
+          <h2>Reach Us</h2>
+          <p><a href="{{ site.phoneHref }}">{{ site.phoneDisplay }}</a></p>
+          <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+          <a class="btn btn--review" href="{{ site.reviewUrl }}" target="_blank" rel="noopener noreferrer">&#9733; Leave Us a Review</a>
+        </div>
+        <div class="contact-details__block">
+          <h2>Service Area</h2>
+          <p>Proudly serving Green Bay and 16 neighboring communities &mdash; see the full list below.</p>
+        </div>
+      </div>
+    </section>

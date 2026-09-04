@@ -1,0 +1,108 @@
+# Project Specs — Ren & Ash Home Co. Website
+
+## What the app does and who uses it
+
+A marketing/lead-generation website for Ren & Ash Home Co., a handyman/home repair business in Green Bay, WI, owned/operated by Kyle Novak. Visitors are local homeowners looking for small home repair and maintenance help. The site's job is to:
+
+- Explain who Ren & Ash is and what they do
+- List services offered
+- Build trust (licensed/insured, reviews, owner story)
+- Get visitors to request an estimate — by phone, email, or the online quote-request form
+- Show the service area (Green Bay + 16 neighboring communities)
+
+There is no login, no user accounts, and no e-commerce — it's a static informational site with one conversion goal: get a lead to reach out.
+
+## Tech stack
+
+- Plain HTML, CSS, and a small amount of vanilla JavaScript — output is still static HTML, no client-side framework
+- **Build step (added for SEO phase, 2026-08-26):** a minimal static-site tool (Eleventy) shares one header/nav/footer/schema template across all pages at build time, instead of hand-duplicating that markup into every file. Requires Node/npm locally to run `build`; the deployed output is plain static HTML/CSS/JS — hosting requirements don't change.
+- One shared stylesheet (`styles.css`) for all pages
+- No database — there is no dynamic data on the site
+- No auth — entire site is public
+- Hosting: not yet chosen (static file hosting — e.g. Netlify, Vercel, or GitHub Pages would all work; needs HTTPS since the quote-request embed requires it)
+- Domain: www.RenAndAsh.com (not yet pointed at a host)
+
+## Pages and user flows
+
+All pages are public, no authenticated areas.
+
+- **`/` (Home)** — Hero with tagline/phone CTA, trust badges, services grid, owner bio/story (short excerpt + expandable full story), repeated CTA
+- **`/gallery/`** — Currently a "Photos Coming Soon" placeholder (honest, not a bug) with links to leave/read reviews and get an estimate. Will hold before/after project photos once Kyle has some to add.
+- **`/contact/`** — Hero CTA (call/email), trust bar, embedded "Request a Quote" form (Handyman Champion, via iframe), hours, phone/email, review link, service area blurb
+- **`/services/[service-slug]/`** — one page per real service line (15 pages; see Service Pages below)
+- **`/service-area/[city-slug]/`** — one page per priority city (5 pages; see Location Pages below)
+
+**Primary flow:** Visitor lands on Home, a service page, or a city page (via search) → reads about services/trust signals → clicks "Get a Free Estimate" → lands on Contact → calls, emails, or fills out the embedded quote form.
+
+**Secondary flow:** Visitor leaves a Google review via the review button (footer on every page, or QR code on printed mailers).
+
+### Service pages (Priority 2 of SEO plan)
+
+One page per service, using the locked 15-item service list. Each needs a unique H1, unique meta title/description, 300–500 words of genuinely useful non-duplicated copy, a call+estimate CTA above the fold, and internal links to 2–3 related service or location pages.
+
+Slugs: `drywall-repair`, `painting`, `tv-mounting`, `dryer-vent-cleaning`, `fence-repair`, `deck-repair`, `gutter-cleaning`, `furniture-assembly`, `picture-mirror-hanging`, `electrical-ceiling-fan-installation`, `punch-list-repairs`, `general-maintenance`, `light-plumbing`, `aging-in-place-installations`, `commercial-residential-property-maintenance`.
+
+### Location pages (Priority 2 of SEO plan)
+
+Confirmed priority cities (2026-08-26): **Green Bay, De Pere, Ashwaubenon, Howard, Shawano** — first 5 pages, not the full 5-county town list. Each page gets genuinely varied intro copy (not template find/replace) to avoid thin/duplicate content penalties.
+
+Slugs: `green-bay`, `de-pere`, `ashwaubenon`, `howard`, `shawano`.
+
+Longer-term (not in this phase): combine into `/services/[service-slug]/[city-slug]/` pages, but only for the top 3–4 services × top 3–4 cities — not every combination.
+
+## Data models and where data is stored
+
+None. The site has no backend and stores no data itself.
+
+- Quote/estimate requests are captured by the third-party Handyman Champion form (data lives in Kyle's Handyman Champion account, not this repo)
+- Reviews are captured by Google (via the Google review link/QR code), not this repo
+
+## Third-party services
+
+- **Handyman Champion** — quote-request form, embedded via `<iframe>` on the Contact page (`app.handymanchampion.com`). Requires the parent page to be served over HTTPS (its CSP `frame-ancestors` policy blocks non-https/`file://` embedding).
+- **Google** — review link (`g.page/r/CSNAzEmvCaynEBM/review`), used in footer buttons and on a printed QR code
+
+No API keys, secrets, or `.env` file are involved — everything is a public link/embed.
+
+## SEO / local search plan (added 2026-08-26)
+
+Goal: rank in the local map-pack and organic results for "handyman near me" / "[service] + [city]" searches across Brown, Outagamie, Shawano, Oconto, and Kewaunee counties. Source: Kyle's SEO implementation spec, pasted 2026-08-26. Confirmed inputs: services list unchanged (15 items, still accurate), priority cities are Green Bay/De Pere/Ashwaubenon/Howard/Shawano, Google Business Profile is **already claimed**, no real project photos yet (use placeholders, same pattern as the Gallery page).
+
+**Execution order (code-buildable items only):**
+1. Technical SEO basics — mobile-responsive/fast (target 90+ Lighthouse mobile score), unique title/meta description per page, descriptive alt text on every image, exactly one H1 per page with logical H2/H3 structure, fix any broken links
+2. Site structure — build the `/services/` and `/service-area/` pages described above
+3. `LocalBusiness`/`HomeAndConstructionBusiness` JSON-LD schema sitewide (name, service area, phone, hours, license info), XML sitemap, breadcrumb navigation + schema
+4. Search Console / Bing Webmaster Tools verification (Kyle needs to do the actual account verification step; Claude can generate the verification file/meta tag once Kyle has the code)
+
+**Manual/ops action items — not code changes, Kyle owns these:**
+- **Priority 1 (Google Business Profile):** already claimed — remaining work is refining categories, service area, hours, Posts cadence, and a review-request process tied to whatever CRM/FSM tool Kyle ends up using (Jobber/Housecall Pro/MotionOps)
+- **Priority 4 (citations & backlinks):** NAP consistency check across GBP/Facebook/directories, listings on Yelp/Angi/Nextdoor/BBB/Bing Places, Chamber of Commerce membership, sponsorship/community backlink opportunities
+
+**Ongoing backlog (not blocking this phase):** Priority 5 content/blog — 1–2 posts/month once core site structure is done, covering practical + seasonal (Wisconsin weather) homeowner topics.
+
+**What NOT to do:** no unnatural city-name keyword-stuffing; no near-duplicate city pages (city name swapped, nothing else changed); no cheap directory link packages.
+
+## What "done" looks like
+
+**Phase 1 — launch-ready (in progress):**
+
+- [x] Homepage, Contact, and Gallery pages built with locked copy and shared styling
+- [x] Quote-request form embedded on Contact page
+- [x] Google review link/QR code in place (site + print)
+- [ ] Hosting chosen and site deployed over HTTPS
+- [ ] Domain (www.RenAndAsh.com) pointed at the host
+- [ ] Live smoke test: every button, link, and the quote form all confirmed working on the real deployed URL
+- [ ] Real project photos added to replace the Gallery "Coming Soon" placeholder (whenever Kyle has photos)
+
+**Phase 2 — SEO buildout:**
+
+- [x] Eleventy build step set up, existing 3 pages migrated to shared template with no visual/content regressions (verified via local build + browser check)
+- [x] Technical SEO basics applied sitewide (unique titles/meta descriptions per page, breadcrumb nav, exactly one H1 per page — verified programmatically across all 25 pages; alt text was already fine, only image sitewide is the logo)
+- [x] 15 service pages built (`/services/[slug]/`)
+- [x] 5 location pages built (`/service-area/[slug]/`)
+- [x] LocalBusiness (HomeAndConstructionBusiness) schema, Service schema, BreadcrumbList schema, and sitemap.xml added — all verified to parse as valid JSON-LD
+- [ ] Search Console + Bing Webmaster Tools verified (joint Kyle/Claude step — needs live deployed site first)
+
+Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
+
+Future/ongoing work (not blocking initial launch): combined service+city pages for top combinations, blog/content backlog, any future scheduling/payment integrations.

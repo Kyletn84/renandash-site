@@ -1,0 +1,49 @@
+---
+layout: base.njk
+title: "Gallery | Ren & Ash Home Co."
+description: "See completed home repair and maintenance projects from Ren & Ash Home Co., serving Green Bay, WI and Northeast Wisconsin."
+permalink: /gallery/
+breadcrumbs:
+  - name: Home
+    url: /
+  - name: Gallery
+    url: /gallery/
+---
+    <section class="hero">
+      <div class="hero__inner">
+        <h1 class="hero__title">Our Work</h1>
+        <p class="hero__subtitle">We're just getting started — check back soon for photos of completed projects around Green Bay.</p>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="trust-bar__inner">
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.licenseTitle }}</span>
+          <span class="trust-item__desc">{{ site.licenseDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
+          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">Free Estimates</span>
+          <span class="trust-item__desc">When a site visit isn't needed</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="coming-soon">
+      <div class="coming-soon__inner">
+        <svg class="coming-soon__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 8a2 2 0 0 1 2-2h1.17a2 2 0 0 0 1.66-.9l.34-.5a2 2 0 0 1 1.66-.9h2.34a2 2 0 0 1 1.66.9l.34.5a2 2 0 0 0 1.66.9H18a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <circle cx="12" cy="13" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <h2 class="section-title">Photos Coming Soon</h2>
+        <p class="coming-soon__desc">We're building up a library of before-and-after photos as we complete projects around Green Bay. In the meantime, take a look at what customers are saying, or reach out to get your project started.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--outline-dark" href="{{ site.reviewUrl }}" target="_blank" rel="noopener noreferrer">Read Our Reviews</a>
+        </div>
+      </div>
+    </section>

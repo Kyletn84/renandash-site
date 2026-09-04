@@ -1,0 +1,38 @@
+---
+layout: base.njk
+title: "Handyman Services | Ren & Ash Home Co."
+description: "Drywall repair, painting, gutter cleaning, TV mounting, and more — see the full list of handyman services from Ren & Ash Home Co. in Green Bay, WI."
+permalink: /services/
+breadcrumbs:
+  - name: Home
+    url: /
+  - name: Services
+    url: /services/
+---
+    <section class="hero hero--page">
+      <div class="hero__inner">
+        <h1 class="hero__title">Our Services</h1>
+        <p class="hero__subtitle">Focused on the small jobs and repairs that keep a home running. Don't see what you need below? Ask, and we'll see if it's a fit.</p>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="services__inner">
+        <ul class="services__grid">
+          {% for service in services %}
+          <li><a class="service-card" href="/services/{{ service.slug }}/">{{ service.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="cta-band__inner">
+        <h2 class="cta-band__title">Ready to Get Started?</h2>
+        <p class="cta-band__desc">Proudly serving Green Bay and 16 neighboring communities.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
+        </div>
+      </div>
+    </section>

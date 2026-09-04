@@ -1,0 +1,68 @@
+---
+pagination:
+  data: services
+  size: 1
+  alias: service
+  addAllPagesToCollections: true
+permalink: "/services/{{ service.slug }}/"
+layout: base.njk
+---
+    <section class="hero hero--page">
+      <div class="hero__inner">
+        <h1 class="hero__title">{{ service.h1 }}</h1>
+        <p class="hero__subtitle">{{ service.intro }}</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="trust-bar__inner">
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.licenseTitle }}</span>
+          <span class="trust-item__desc">{{ site.licenseDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
+          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">Free Estimates</span>
+          <span class="trust-item__desc">When a site visit isn't needed</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-copy">
+      <div class="page-copy__inner">
+        {% for paragraph in service.body %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="related-links">
+      <div class="related-links__inner">
+        <h2 class="section-title">Related Services</h2>
+        <ul class="related-links__grid">
+          {% for slug in service.related %}
+          {% set rel = services | findBySlug(slug) %}
+          <li><a class="service-card" href="/services/{{ rel.slug }}/">{{ rel.name }}</a></li>
+          {% endfor %}
+        </ul>
+        <p class="related-links__area">Serving this service throughout <a href="/service-area/">Green Bay and Northeast Wisconsin</a>.</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="cta-band__inner">
+        <h2 class="cta-band__title">Ready to Get Started?</h2>
+        <p class="cta-band__desc">Proudly serving Green Bay and 16 neighboring communities.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
+        </div>
+      </div>
+    </section>

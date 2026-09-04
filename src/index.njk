@@ -1,0 +1,84 @@
+---
+layout: base.njk
+title: "Ren & Ash Home Co. | Professional Home Repair & Maintenance | Green Bay, WI"
+description: "Licensed, insured handyman serving Green Bay, WI and Northeast Wisconsin. Drywall repair, painting, gutter cleaning, and more. Free estimates."
+breadcrumbs:
+  - name: Home
+    url: /
+---
+    <section class="hero">
+      <div class="hero__inner">
+        <h1 class="hero__title">Green Bay's Trusted Handyman for Home Repairs &amp; Maintenance</h1>
+        <p class="hero__subtitle">Licensed, insured, and ready to help — from quick fixes to full honey-do lists.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="trust-bar__inner">
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.licenseTitle }}</span>
+          <span class="trust-item__desc">{{ site.licenseDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
+          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-item__title">Free Estimates</span>
+          <span class="trust-item__desc">When a site visit isn't needed</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="services__inner">
+        <h2 class="section-title">Services</h2>
+        <p class="section-intro">Focused on the small jobs and repairs that keep a home running. Don't see what you need below? Ask, and we'll see if it's a fit.</p>
+        <ul class="services__grid">
+          {% for service in services %}
+          <li><a class="service-card" href="/services/{{ service.slug }}/">{{ service.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="about__inner">
+        <h2 class="section-title">About Ren &amp; Ash</h2>
+        <p class="about__excerpt">
+          Ren &amp; Ash Home Co. is built on a lifetime of hands-on work — from growing up on our family farm, to building houses alongside my dad, to teaching trades in the classroom, to remodeling and expanding the home where I'm raising my own kids. I started this business to bring that same craftsmanship to the small, everyday jobs that keep a home running. The name is inspired by my children — the reason I do any of this in the first place.
+        </p>
+        <details class="about__full">
+          <summary>Read the Full Story</summary>
+          <p>Ren &amp; Ash Home Co. wasn't created in a boardroom. It was built from a lifetime of learning, working, building, and serving others.</p>
+          <p>I grew up on a small farm, where hard work wasn't something you talked about. That upbringing gave me something no school could, a real respect for hard work, follow-through, and doing things right the first time.</p>
+          <p>My dad was a carpenter, and he was my first teacher. Side by side, we worked on multiple ground-up home builds before I even graduated from college. Whether we were framing houses, tackling renovations, or helping friends and neighbors with side projects, I learned the value of craftsmanship, attention to detail, and treating people fairly.</p>
+          <p>In college, I spent two summers working for a local handyman. That's where my skills really started to stack up, apartment flips, window and door replacements, fence and deck repair, basic plumbing and electrical, lawn and yard care. You name it, I did it. Nothing fancy, just real work for real people.</p>
+          <p>Following college, I stepped into teaching, where I got to share the trades I loved, cabinetry, home maintenance, construction, and all the hands-on skills I'd spent a lifetime building. Many of the same skills I perform today were once lessons I shared in the classroom. Teaching reinforced something I still believe strongly: knowledge should be shared. Whether I'm repairing something in your home or helping you understand how it works, I'm always happy to teach homeowners who want to learn.</p>
+          <p>When my wife and I bought our first home together, it needed everything. I remodeled it, but as our family grew and we knew this was home for the long haul, I added 1,100 square feet and re-laid out the entire existing floor plan so the old and new actually worked together. That project expanded what I already knew and pushed my skills to another level.</p>
+          <p>Following my years teaching trades, I moved into the private sector and climbed the corporate ladder for a while. Good work, good people, but somewhere along the way I realized I missed using my hands. I missed building something and seeing it finished. I missed the satisfaction that comes from a job well done in the most literal sense.</p>
+          <p>So I came back to my roots. That's what ultimately led to the creation of Ren &amp; Ash Home Co.</p>
+          <p>The name Ren &amp; Ash comes from our children, the reason behind everything we do. This business is about more than home repairs. It's about building a legacy of hard work, integrity, craftsmanship, and service. The lessons I learned growing up on a farm and working alongside my father are the same lessons I hope to pass on to my own children.</p>
+          <p>I'm not here to build houses. I'm here to help you maintain yours, repair what needs fixing, and take real pride in where you live. That's what this is all about.</p>
+          <p>And if you ever want to learn how something is done along the way, just ask. That part comes free.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="cta-band__inner">
+        <h2 class="cta-band__title">Ready to Get Started?</h2>
+        <p class="cta-band__desc">Proudly serving Green Bay and 16 neighboring communities.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
+        </div>
+        <p class="cta-band__review">
+          <a href="{{ site.reviewUrl }}" target="_blank" rel="noopener noreferrer">&#9733; Already a customer? Leave us a review on Google</a>
+        </p>
+      </div>
+    </section>

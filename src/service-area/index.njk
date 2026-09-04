@@ -1,0 +1,40 @@
+---
+layout: base.njk
+title: "Service Area | Ren & Ash Home Co."
+description: "Ren & Ash Home Co. serves Green Bay, WI and 16 neighboring communities across Brown, Outagamie, Shawano, Oconto, and Kewaunee counties."
+permalink: /service-area/
+breadcrumbs:
+  - name: Home
+    url: /
+  - name: Service Area
+    url: /service-area/
+---
+    <section class="hero hero--page">
+      <div class="hero__inner">
+        <h1 class="hero__title">Where We Work</h1>
+        <p class="hero__subtitle">Based in Green Bay, serving communities across {{ site.serviceAreaCounties | join(", ") }}.</p>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="services__inner">
+        <h2 class="section-title">Featured Areas</h2>
+        <ul class="services__grid">
+          {% for city in cities %}
+          <li><a class="service-card" href="/service-area/{{ city.slug }}/">{{ city.name }}</a></li>
+          {% endfor %}
+        </ul>
+        <p class="section-intro" style="margin-top: 2.5rem;">We also regularly serve Allouez, Bellevue, Ledgeview, Lawrence, Suamico, Hobart, Pulaski, Seymour, Bonduel, Luxemburg, Oconto Falls, and New Franken. Don't see your town? Reach out — chances are we cover it.</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="cta-band__inner">
+        <h2 class="cta-band__title">Ready to Get Started?</h2>
+        <p class="cta-band__desc">Proudly serving Green Bay and 16 neighboring communities.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
+        </div>
+      </div>
+    </section>

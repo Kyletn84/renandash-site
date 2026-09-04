@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% set pageTitle = service.metaTitle or city.metaTitle or title %}
+  {% set pageDescription = service.metaDescription or city.metaDescription or description %}
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ pageDescription }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="stylesheet" href="/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "{{ site.name }}",
+    "description": "{{ site.tagline }} serving Green Bay, WI and Northeast Wisconsin.",
+    "url": "{{ site.url }}",
+    "telephone": "{{ site.phoneDisplay }}",
+    "email": "{{ site.email }}",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "{{ site.addressLocality }}",
+      "addressRegion": "{{ site.addressRegion }}",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      {% for town in site.serviceAreaTowns %}"{{ town }}"{% if not loop.last %},{% endif %}{% endfor %}
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    "priceRange": "$$"
+  }
+  </script>
+
+  {% if service %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "{{ service.name }}",
+    "provider": { "@type": "HomeAndConstructionBusiness", "name": "{{ site.name }}" },
+    "areaServed": "Green Bay, WI and Northeast Wisconsin",
+    "description": "{{ service.metaDescription }}"
+  }
+  </script>
+  {% endif %}
+
+  {% set crumbs = breadcrumbs %}
+  {% if service %}
+    {% set crumbs = [ {name: "Home", url: "/"}, {name: "Services", url: "/services/"}, {name: service.name, url: "/services/" ~ service.slug ~ "/"} ] %}
+  {% elif city %}
+    {% set crumbs = [ {name: "Home", url: "/"}, {name: "Service Area", url: "/service-area/"}, {name: city.name, url: "/service-area/" ~ city.slug ~ "/"} ] %}
+  {% endif %}
+
+  {% if crumbs %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {% for crumb in crumbs %}
+      { "@type": "ListItem", "position": {{ loop.index }}, "name": "{{ crumb.name }}", "item": "{{ site.url }}{{ crumb.url }}" }{% if not loop.last %},{% endif %}
+      {% endfor %}
+    ]
+  }
+  </script>
+  {% endif %}
+</head>
+<body>
+
+{% include "header.njk" %}
+
+  <main id="main-content">
+{% if crumbs and crumbs.length > 1 %}
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        {% for crumb in crumbs %}
+        <li>{% if not loop.last %}<a href="{{ crumb.url }}">{{ crumb.name }}</a>{% else %}<span aria-current="page">{{ crumb.name }}</span>{% endif %}</li>
+        {% endfor %}
+      </ol>
+    </nav>
+{% endif %}
+{{ content | safe }}
+  </main>
+
+{% include "footer.njk" %}
+
+{% if extraScript %}{{ extraScript | safe }}{% endif %}
+
+</body>
+</html>

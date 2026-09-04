@@ -1,0 +1,28 @@
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer-about">
+        <h2>{{ site.name }}</h2>
+        <p>{{ site.tagline }}<br>{{ site.addressLocality }}, {{ site.addressRegion }}</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Contact</h2>
+        <p>
+          {{ site.owner }}, {{ site.ownerTitle }}<br>
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+          <a href="{{ site.url }}">www.RenAndAsh.com</a>
+        </p>
+        <a class="btn btn--review" href="{{ site.reviewUrl }}" target="_blank" rel="noopener noreferrer">&#9733; Leave Us a Review</a>
+      </div>
+      <div class="footer-service-area">
+        <h2>Service Area</h2>
+        <ul class="service-area__list">
+          {% for town in site.serviceAreaTowns %}
+          <li>{% if citySlugs[town] %}<a href="/service-area/{{ citySlugs[town] }}/">{{ town }}</a>{% else %}{{ town }}{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>&copy; 2026 {{ site.name }}. All rights reserved.</p>
+    </div>
+  </footer>

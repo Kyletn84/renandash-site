@@ -355,6 +355,7 @@ ul {
 }
 
 .service-card {
+  display: block;
   background-color: var(--color-white);
   border-top: 3px solid var(--color-burnt-orange);
   border-radius: 4px;
@@ -365,6 +366,15 @@ ul {
   font-weight: 600;
   letter-spacing: 0.01em;
   box-shadow: 0 1px 3px rgba(10, 31, 54, 0.08);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+a.service-card:hover,
+a.service-card:focus {
+  color: var(--color-navy);
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(10, 31, 54, 0.15);
+  transform: translateY(-1px);
 }
 
 /* About */
@@ -565,6 +575,107 @@ ul {
   background-color: var(--color-burnt-orange-light);
   color: var(--color-navy);
   text-decoration: none;
+}
+
+/* Breadcrumbs */
+
+.breadcrumbs {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 1.5rem 0;
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.breadcrumbs li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.breadcrumbs li:not(:last-child)::after {
+  content: "/";
+  margin-left: 0.4rem;
+  color: var(--color-text-muted);
+}
+
+.breadcrumbs a {
+  color: var(--color-text-muted);
+  text-decoration: underline;
+}
+
+.breadcrumbs a:hover,
+.breadcrumbs a:focus {
+  color: var(--color-burnt-orange);
+}
+
+/* Sub-page hero (services / service-area / individual service & city pages) */
+
+.hero--page {
+  padding-bottom: 4rem;
+}
+
+/* Page copy (service & location page body text) */
+
+.page-copy {
+  background-color: var(--color-off-white);
+  padding: 1rem 1.5rem 3rem;
+}
+
+.page-copy__inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.page-copy__inner p {
+  line-height: 1.65;
+  margin: 0 0 1.25rem;
+  color: var(--color-text);
+}
+
+.page-copy__inner p:last-child {
+  margin-bottom: 0;
+}
+
+/* Related links (service & location page cross-links) */
+
+.related-links {
+  background-color: var(--color-off-white);
+  padding: 0 1.5rem 4rem;
+}
+
+.related-links__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.related-links__inner .section-title {
+  text-align: left;
+  margin-top: 2rem;
+}
+
+.related-links__inner .section-title:first-child {
+  margin-top: 0;
+}
+
+.related-links__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.related-links__area {
+  margin-top: 2rem;
+  color: var(--color-text-muted);
 }
 
 @media (max-width: 600px) {

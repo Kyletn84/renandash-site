@@ -1,0 +1,20 @@
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-logo" href="/">
+        <img class="site-logo__img" src="/images/logo-white.png" alt="{{ site.name }} logo">
+        <span class="site-logo__text">
+          <span class="site-logo__name">{{ site.name }}</span>
+          <span class="site-logo__tagline">{{ site.tagline }}</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="/services/" {% if page.url == "/services/" %}aria-current="page"{% endif %}>Services</a></li>
+          <li><a href="/service-area/" {% if page.url == "/service-area/" %}aria-current="page"{% endif %}>Service Area</a></li>
+          <li><a href="/gallery/" {% if page.url == "/gallery/" %}aria-current="page"{% endif %}>Gallery</a></li>
+          <li><a href="/contact/" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
