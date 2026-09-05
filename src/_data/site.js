@@ -1,8 +1,8 @@
 module.exports = {
   name: "Ren & Ash Home Co.",
   tagline: "Professional Home Repair & Maintenance",
-  phoneDisplay: "(920) 241-6612",
-  phoneHref: "tel:19202416612",
+  phoneDisplay: "(920) 241-6622",
+  phoneHref: "tel:19202416622",
   email: "Kyle@RenAndAsh.com",
   url: "https://www.renandash.com",
   reviewUrl: "https://g.page/r/CSNAzEmvCaynEBM/review",
