@@ -8,7 +8,7 @@ module.exports = {
   reviewUrl: "https://g.page/r/CSNAzEmvCaynEBM/review",
   hours: "Monday–Friday: 8:00 AM – 5:00 PM",
   hoursNote: "Evenings and weekends available by appointment.",
-  tripFeeTitle: "$99 Minimum Trip Fee",
+  tripFeeTitle: "$99 Dispatch Fee",
   tripFeeDesc: "Credited to your job if you book",
   licenseTitle: "Licensed & Insured",
   licenseDesc: "Licensed contractor in Wisconsin",

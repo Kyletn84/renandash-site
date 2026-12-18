@@ -19,8 +19,8 @@ There is no login, no user accounts, and no e-commerce — it's a static informa
 - One shared stylesheet (`styles.css`) for all pages
 - No database — there is no dynamic data on the site
 - No auth — entire site is public
-- Hosting: not yet chosen (static file hosting — e.g. Netlify, Vercel, or GitHub Pages would all work; needs HTTPS since the quote-request embed requires it)
-- Domain: www.RenAndAsh.com (not yet pointed at a host)
+- Hosting: **Netlify** (serves the site over HTTPS, which the quote-request embed requires). Code lives on GitHub at `Kyletn84/renandash-site`; changes are published by pushing to the `master` branch.
+- Domain: renandash.com (live on Netlify; www.renandash.com redirects to it)
 
 ## Pages and user flows
 
@@ -89,8 +89,8 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 - [x] Homepage, Contact, and Gallery pages built with locked copy and shared styling
 - [x] Quote-request form embedded on Contact page
 - [x] Google review link/QR code in place (site + print)
-- [ ] Hosting chosen and site deployed over HTTPS
-- [ ] Domain (www.RenAndAsh.com) pointed at the host
+- [x] Hosting chosen (Netlify) and site deployed over HTTPS
+- [x] Domain (renandash.com) pointed at the host
 - [ ] Live smoke test: every button, link, and the quote form all confirmed working on the real deployed URL
 - [ ] Real project photos added to replace the Gallery "Coming Soon" placeholder (whenever Kyle has photos)
 
@@ -104,5 +104,13 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 - [ ] Search Console + Bing Webmaster Tools verified (joint Kyle/Claude step — needs live deployed site first)
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
+
+## Current task (2026-12-18): homepage reviews, fee wording, About text
+
+1. **Google reviews on the homepage** — add a "What Customers Are Saying" section right below the trust bar (above Services) on the homepage, showing Kyle's 3 Google Business Profile reviews: star rating, review text, reviewer name, plus a "Read more reviews on Google" link and the existing "Leave a Review" link. Reviews are copied into the site by hand and kept in one data file (`src/_data/reviews.js`), so adding a 4th later is a small copy-paste. No live Google widget/API: that needs an API key or a paid third-party script, and slows the page. No review-star "schema" markup (Google doesn't allow businesses to mark up reviews of themselves on their own site).
+2. **"Trip fee" → "Dispatch fee"** — the shared trust-bar badge (on every page) becomes "$99 Dispatch Fee / Credited to your job if you book", and every "$99 trip fee" sentence on the 15 service pages and 5 city pages is reworded to "dispatch fee". Sentences that use "trip" in the normal travel sense (e.g. "we make the trip up from Green Bay") stay as they are.
+3. **About section (homepage full story)** — change "I grew up on a small farm, where hard work wasn't something you talked about." to "I grew up on a small farm, where hard work wasn't something you just talked about, it's something you did."
+
+**Done when:** site builds with no errors; homepage shows the 3 reviews (checked at desktop and phone width); no page still says "trip fee"; About sentence updated; changes pushed to GitHub and confirmed live on renandash.com.
 
 Future/ongoing work (not blocking initial launch): combined service+city pages for top combinations, blog/content backlog, any future scheduling/payment integrations.

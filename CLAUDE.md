@@ -63,7 +63,7 @@ When a task involves external tools or technical elements that a non-coder would
 
 - **Language:** Plain HTML, CSS, and a small amount of vanilla JavaScript — output is static files, no client-side framework
 - **Build step (added 2026-08-26 for SEO buildout):** Eleventy, used only to share one header/nav/footer/schema template across pages instead of hand-duplicating markup. Requires Node/npm locally to build. See `project_specs.md` for why this was added.
-- **Hosting:** Static file hosting (host TBD — see project_specs.md once deployment is set up)
+- **Hosting:** Netlify (live at renandash.com) — see project_specs.md
 - **Third-party embeds:** Handyman Champion (Request a Quote form, embedded via iframe on the Contact page)
 
 ---

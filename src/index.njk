@@ -34,6 +34,24 @@ breadcrumbs:
       </div>
     </section>
 
+    <section class="reviews">
+      <div class="reviews__inner">
+        <h2 class="section-title">What Customers Are Saying</h2>
+        <ul class="reviews__grid">
+          {%- for review in reviews %}
+          <li class="review-card">
+            <p class="review-card__stars" aria-label="{{ review.stars }} out of 5 stars">{% for i in range(0, review.stars) %}&#9733;{% endfor %}</p>
+            <blockquote class="review-card__text">&ldquo;{{ review.text }}&rdquo;</blockquote>
+            <p class="review-card__name">&mdash; {{ review.name }}, Google review</p>
+          </li>
+          {%- endfor %}
+        </ul>
+        <p class="reviews__more">
+          <a class="btn btn--outline-dark" href="{{ site.reviewUrl }}" target="_blank" rel="noopener noreferrer">See All Reviews on Google</a>
+        </p>
+      </div>
+    </section>
+
     <section class="services">
       <div class="services__inner">
         <h2 class="section-title">Services</h2>
@@ -55,7 +73,7 @@ breadcrumbs:
         <details class="about__full">
           <summary>Read the Full Story</summary>
           <p>Ren &amp; Ash Home Co. wasn't created in a boardroom. It was built from a lifetime of learning, working, building, and serving others.</p>
-          <p>I grew up on a small farm, where hard work wasn't something you talked about. That upbringing gave me something no school could, a real respect for hard work, follow-through, and doing things right the first time.</p>
+          <p>I grew up on a small farm, where hard work wasn't something you just talked about, it's something you did. That upbringing gave me something no school could, a real respect for hard work, follow-through, and doing things right the first time.</p>
           <p>My dad was a carpenter, and he was my first teacher. Side by side, we worked on multiple ground-up home builds before I even graduated from college. Whether we were framing houses, tackling renovations, or helping friends and neighbors with side projects, I learned the value of craftsmanship, attention to detail, and treating people fairly.</p>
           <p>In college, I spent two summers working for a local handyman. That's where my skills really started to stack up, apartment flips, window and door replacements, fence and deck repair, basic plumbing and electrical, lawn and yard care. You name it, I did it. Nothing fancy, just real work for real people.</p>
           <p>Following college, I stepped into teaching, where I got to share the trades I loved, cabinetry, home maintenance, construction, and all the hands-on skills I'd spent a lifetime building. Many of the same skills I perform today were once lessons I shared in the classroom. Teaching reinforced something I still believe strongly: knowledge should be shared. Whether I'm repairing something in your home or helping you understand how it works, I'm always happy to teach homeowners who want to learn.</p>
