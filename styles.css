@@ -853,6 +853,21 @@ a.service-card:focus {
 }
 
 @media (max-width: 600px) {
+  .main-nav {
+    width: 100%;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.25rem;
+  }
+
+  .main-nav a {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
   .about__intro {
     grid-template-columns: 1fr;
     gap: 1.5rem;

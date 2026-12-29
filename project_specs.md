@@ -105,6 +105,12 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
 
+## Completed task (2026-12-29, live): phone menu width
+
+- The top menu was wider than phone screens, so pages could slide sideways and showed a light strip on the right. On screens 600px and narrower the menu now fits the screen width. Computer view unchanged.
+
+**Done when:** no page is wider than the screen at common phone sizes, Kyle approves the preview, and it is confirmed live.
+
 ## Completed task (2026-12-29, live): family photo in the homepage About section
 
 - Add Kyle's family portrait (`images/family.jpg`, cropped and shrunk for the web) to the homepage About section: beside the story on a computer, above it on a phone.
