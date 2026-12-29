@@ -105,7 +105,27 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
 
-## Current task (2026-12-18): homepage reviews, fee wording, About text
+## Current task (2026-12-29): estimate wording + workmanship warranty — approved, published
+
+**1. Estimate and fee wording**
+- **Buttons:** every "Get a Free Estimate" button becomes "Request an Estimate". The Contact page headline "Request a Free Estimate" changes to match.
+- **Fee badge (every page that has it):** "$99 Dispatch Fee" becomes "$99 On-Site Estimate" (Kyle confirmed 2026-12-29), price visible. The line under it becomes "Credited to your job if you book. Free online estimates from photos."
+- **Badge order:** Licensed & Insured, then Free Online Estimates, then $99 On-Site Estimate.
+- **Free estimate badge:** title becomes "Free Online Estimates", line under it becomes "Send photos and we'll quote most jobs free".
+- **Service and city pages:** sentences saying every job or visit "starts with" a $99 dispatch fee are reworded to match: many jobs can be quoted free from photos; if we need to see it first, an on-site estimate is $99, credited if you book.
+- **Search descriptions:** "free estimates" becomes "free online estimates".
+- **Not on the website:** the "45 minutes of labor" detail (confirmed it isn't there now), and how long the $99 credit lasts (goes on the quote itself).
+- **Not included unless Kyle confirms he charges it:** a "$99 Service Minimum" for small jobs, which would go on the Services page only.
+
+**2. Workmanship warranty**
+- **Homepage badge:** a shield-style "Workmanship Warranty" badge directly below the trust bar and above the reviews, reading "1 year on most work" with a short promise and a "See What's Covered" link. No "satisfaction guaranteed" wording.
+- **New page `/warranty/`:** the terms from Kyle's warranty PDF (coverage periods, what's covered, what's not, how to get it fixed, fine print), without the blank customer sign-off form. Linked from the badge and the footer.
+- The badge and page both state the shorter periods (90 days for caulk, grout, touch-ups and similar; 7 days for cleaning and maintenance), so the 1-year claim isn't overstated.
+- The PDF says "no trip fee for a warranty visit"; the web page says "no charge for a warranty visit".
+
+**Done when:** site builds with no errors; no button says "Get a Free Estimate"; badge and warranty page checked at desktop and phone width; warranty page matches the PDF terms; published and confirmed live.
+
+## Completed task (2026-12-18, live): homepage reviews, fee wording, About text
 
 1. **Google reviews on the homepage** — add a "What Customers Are Saying" section right below the trust bar (above Services) on the homepage, showing Kyle's 3 Google Business Profile reviews: star rating, review text, reviewer name, plus a "Read more reviews on Google" link and the existing "Leave a Review" link. Reviews are copied into the site by hand and kept in one data file (`src/_data/reviews.js`), so adding a 4th later is a small copy-paste. No live Google widget/API: that needs an API key or a paid third-party script, and slows the page. No review-star "schema" markup (Google doesn't allow businesses to mark up reviews of themselves on their own site).
 2. **"Trip fee" → "Dispatch fee"** — the shared trust-bar badge (on every page) becomes "$99 Dispatch Fee / Credited to your job if you book", and every "$99 trip fee" sentence on the 15 service pages and 5 city pages is reworded to "dispatch fee". Sentences that use "trip" in the normal travel sense (e.g. "we make the trip up from Green Bay") stay as they are.

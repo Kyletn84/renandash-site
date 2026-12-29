@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Ren & Ash Home Co. | Professional Home Repair & Maintenance | Green Bay, WI"
-description: "Licensed, insured handyman serving Green Bay, WI and Northeast Wisconsin. Drywall repair, painting, gutter cleaning, and more. Free estimates."
+description: "Licensed, insured handyman serving Green Bay, WI and Northeast Wisconsin. Drywall repair, painting, gutter cleaning, and more. Free online estimates."
 breadcrumbs:
   - name: Home
     url: /
@@ -11,7 +11,7 @@ breadcrumbs:
         <h1 class="hero__title">Green Bay's Trusted Handyman for Home Repairs &amp; Maintenance</h1>
         <p class="hero__subtitle">Licensed, insured, and ready to help — from quick fixes to full honey-do lists.</p>
         <div class="hero__ctas">
-          <a class="btn btn--primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--primary" href="/contact/">Request an Estimate</a>
           <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
         </div>
       </div>
@@ -24,12 +24,30 @@ breadcrumbs:
           <span class="trust-item__desc">{{ site.licenseDesc }}</span>
         </div>
         <div class="trust-item">
+          <span class="trust-item__title">{{ site.estimateTitle }}</span>
+          <span class="trust-item__desc">{{ site.estimateDesc }}</span>
+        </div>
+        <div class="trust-item">
           <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
           <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
         </div>
-        <div class="trust-item">
-          <span class="trust-item__title">Free Estimates</span>
-          <span class="trust-item__desc">When a site visit isn't needed</span>
+      </div>
+    </section>
+
+    <section class="warranty-badge">
+      <div class="warranty-badge__inner">
+        <svg class="warranty-badge__shield" viewBox="0 0 200 230" role="img" aria-label="Workmanship Warranty: 1 year on most work">
+          <path d="M100 6 L190 36 V112 C190 168 152 206 100 224 C48 206 10 168 10 112 V36 Z" fill="#0a1f36" stroke="#c1440e" stroke-width="8" stroke-linejoin="round"/>
+          <text x="100" y="98" class="warranty-badge__number">1 Year</text>
+          <text x="100" y="130" class="warranty-badge__label">Workmanship</text>
+          <text x="100" y="156" class="warranty-badge__label">Warranty</text>
+          <text x="100" y="180" class="warranty-badge__small">On most work</text>
+        </svg>
+        <div class="warranty-badge__text">
+          <h2>Backed by Our Workmanship Warranty</h2>
+          <p>If something we did fails because of how we did it, we'll come back and fix it at no charge for labor or materials.</p>
+          <p class="warranty-badge__terms">Limited warranty: 1 year on most work, 90 days on caulk, grout, touch-ups, and similar items, and 7 days on cleaning and maintenance.</p>
+          <a class="btn btn--outline-dark" href="/warranty/">See What's Covered</a>
         </div>
       </div>
     </section>
@@ -92,7 +110,7 @@ breadcrumbs:
         <h2 class="cta-band__title">Ready to Get Started?</h2>
         <p class="cta-band__desc">Proudly serving Green Bay and 16 neighboring communities.</p>
         <div class="hero__ctas">
-          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Request an Estimate</a>
           <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
         </div>
         <p class="cta-band__review">

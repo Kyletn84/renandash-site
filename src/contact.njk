@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Contact | Ren & Ash Home Co."
-description: "Request a free estimate from Ren & Ash Home Co. Call, email, or fill out our online quote form. Serving Green Bay, WI and Northeast Wisconsin."
+description: "Request a free online estimate from Ren & Ash Home Co. Call, email, or fill out our online quote form. Serving Green Bay, WI and Northeast Wisconsin."
 permalink: /contact/
 breadcrumbs:
   - name: Home
@@ -21,8 +21,8 @@ extraScript: |
 ---
     <section class="hero">
       <div class="hero__inner">
-        <h1 class="hero__title">Request a Free Estimate</h1>
-        <p class="hero__subtitle">Call, email, or reach out below and we'll follow up to schedule your estimate.</p>
+        <h1 class="hero__title">Request an Estimate</h1>
+        <p class="hero__subtitle">Call, email, or reach out below and we'll follow up about your estimate.</p>
         <div class="hero__ctas">
           <a class="btn btn--primary" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
           <a class="btn btn--outline" href="mailto:{{ site.email }}">Email Us</a>
@@ -37,12 +37,12 @@ extraScript: |
           <span class="trust-item__desc">{{ site.licenseDesc }}</span>
         </div>
         <div class="trust-item">
-          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
-          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
+          <span class="trust-item__title">{{ site.estimateTitle }}</span>
+          <span class="trust-item__desc">{{ site.estimateDesc }}</span>
         </div>
         <div class="trust-item">
-          <span class="trust-item__title">Free Estimates</span>
-          <span class="trust-item__desc">When a site visit isn't needed</span>
+          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
+          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
         </div>
       </div>
     </section>

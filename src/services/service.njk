@@ -12,7 +12,7 @@ layout: base.njk
         <h1 class="hero__title">{{ service.h1 }}</h1>
         <p class="hero__subtitle">{{ service.intro }}</p>
         <div class="hero__ctas">
-          <a class="btn btn--primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--primary" href="/contact/">Request an Estimate</a>
           <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
         </div>
       </div>
@@ -25,12 +25,12 @@ layout: base.njk
           <span class="trust-item__desc">{{ site.licenseDesc }}</span>
         </div>
         <div class="trust-item">
-          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
-          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
+          <span class="trust-item__title">{{ site.estimateTitle }}</span>
+          <span class="trust-item__desc">{{ site.estimateDesc }}</span>
         </div>
         <div class="trust-item">
-          <span class="trust-item__title">Free Estimates</span>
-          <span class="trust-item__desc">When a site visit isn't needed</span>
+          <span class="trust-item__title">{{ site.tripFeeTitle }}</span>
+          <span class="trust-item__desc">{{ site.tripFeeDesc }}</span>
         </div>
       </div>
     </section>
@@ -61,7 +61,7 @@ layout: base.njk
         <h2 class="cta-band__title">Ready to Get Started?</h2>
         <p class="cta-band__desc">Proudly serving Green Bay and 16 neighboring communities.</p>
         <div class="hero__ctas">
-          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Get a Free Estimate</a>
+          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Request an Estimate</a>
           <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>
         </div>
       </div>
