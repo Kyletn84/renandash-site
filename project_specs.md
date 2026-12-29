@@ -105,7 +105,15 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
 
-## Current task (2026-12-29): estimate wording + workmanship warranty — approved, published
+## Completed task (2026-12-29, live): family photo in the homepage About section
+
+- Add Kyle's family portrait (`images/family.jpg`, cropped and shrunk for the web) to the homepage About section: beside the story on a computer, above it on a phone.
+- Children are not named in the photo's description. No caption.
+- Temporary: to be replaced by a photo of Kyle with his branded truck.
+
+**Done when:** photo looks right at desktop and phone width, Kyle approves the preview, and it is confirmed live.
+
+## Completed task (2026-12-29, live): estimate wording + workmanship warranty
 
 **1. Estimate and fee wording**
 - **Buttons:** every "Get a Free Estimate" button becomes "Request an Estimate". The Contact page headline "Request a Free Estimate" changes to match.
