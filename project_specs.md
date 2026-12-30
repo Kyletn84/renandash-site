@@ -27,7 +27,7 @@ There is no login, no user accounts, and no e-commerce — it's a static informa
 All pages are public, no authenticated areas.
 
 - **`/` (Home)** — Hero with tagline/phone CTA, trust badges, services grid, owner bio/story (short excerpt + expandable full story), repeated CTA
-- **`/gallery/`** — Currently a "Photos Coming Soon" placeholder (honest, not a bug) with links to leave/read reviews and get an estimate. Will hold before/after project photos once Kyle has some to add.
+- **`/gallery/`** — Before-and-after photos and short descriptions of completed jobs, from `src/_data/projects.js`.
 - **`/contact/`** — Hero CTA (call/email), trust bar, embedded "Request a Quote" form (Handyman Champion, via iframe), hours, phone/email, review link, service area blurb
 - **`/services/[service-slug]/`** — one page per real service line (15 pages; see Service Pages below)
 - **`/service-area/[city-slug]/`** — one page per priority city (5 pages; see Location Pages below)
@@ -92,7 +92,7 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 - [x] Hosting chosen (Netlify) and site deployed over HTTPS
 - [x] Domain (renandash.com) pointed at the host
 - [ ] Live smoke test: every button, link, and the quote form all confirmed working on the real deployed URL
-- [ ] Real project photos added to replace the Gallery "Coming Soon" placeholder (whenever Kyle has photos)
+- [x] Real project photos added to replace the Gallery "Coming Soon" placeholder
 
 **Phase 2 — SEO buildout:**
 
@@ -104,6 +104,21 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 - [ ] Search Console + Bing Webmaster Tools verified (joint Kyle/Claude step — needs live deployed site first)
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
+
+## Completed task (2026-12-30, live): project Gallery
+
+- **Replace "Photos Coming Soon"** on `/gallery/` with real jobs. Each job shows a title with the town, before and after photos side by side (stacked on phones, labeled Before and After), and a short description. Bottom of page: "Request an Estimate" and the Google review link.
+- **Jobs, in this order:**
+  1. Rotted Window Trim Replacement, Seymour (before, after, one rot close-up)
+  2. Basement Door Siding Tie-In, Pulaski
+  3. Bedroom Shelf Installation, Pulaski
+  4. Custom Garage Entry, Pulaski (Kyle confirmed the electrical panel meets Wisconsin code)
+- **Photos:** shrunk for the web, hidden location data removed, saved in `images/gallery/`. Only light cropping and brightening; the work itself is never altered.
+- **Data:** one file, `src/_data/projects.js`, so adding a job later is a small copy-paste.
+- **Not included:** customer names, addresses, or who hired us. Kyle confirmed homeowner permission for all four jobs.
+- **Later:** show jobs on matching service and town pages.
+
+**Done when:** build has no errors; page checked at desktop and phone width; no hidden location data in any photo; Kyle approves the preview; confirmed live.
 
 ## Completed task (2026-12-30, live): one official web address
 

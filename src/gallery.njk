@@ -12,7 +12,7 @@ breadcrumbs:
     <section class="hero">
       <div class="hero__inner">
         <h1 class="hero__title">Our Work</h1>
-        <p class="hero__subtitle">We're just getting started — check back soon for photos of completed projects around Green Bay.</p>
+        <p class="hero__subtitle">Real repairs and projects from homes around Northeast Wisconsin.</p>
       </div>
     </section>
 
@@ -33,17 +33,32 @@ breadcrumbs:
       </div>
     </section>
 
-    <section class="coming-soon">
-      <div class="coming-soon__inner">
-        <svg class="coming-soon__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M4 8a2 2 0 0 1 2-2h1.17a2 2 0 0 0 1.66-.9l.34-.5a2 2 0 0 1 1.66-.9h2.34a2 2 0 0 1 1.66.9l.34.5a2 2 0 0 0 1.66.9H18a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-          <circle cx="12" cy="13" r="3.5" stroke="currentColor" stroke-width="1.5"/>
-        </svg>
-        <h2 class="section-title">Photos Coming Soon</h2>
-        <p class="coming-soon__desc">We're building up a library of before-and-after photos as we complete projects around Green Bay. In the meantime, take a look at what customers are saying, or reach out to get your project started.</p>
+    <section class="projects">
+      <div class="projects__inner">
+        {% for project in projects %}
+        <article class="project">
+          <h2>{{ project.title }}</h2>
+          <div class="project__photos project__photos--{{ project.photos.length }}">
+            {% for photo in project.photos %}
+            <figure class="project__photo">
+              <figcaption>{{ photo.label }}</figcaption>
+              <img src="/images/gallery/{{ photo.file }}" style="aspect-ratio: {{ project.shape }}" loading="lazy" alt="{{ photo.alt }}">
+            </figure>
+            {% endfor %}
+          </div>
+          <p>{{ project.text }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="cta-band__inner">
+        <h2 class="cta-band__title">Have a Project Like One of These?</h2>
+        <p class="cta-band__desc">Send us a few photos and we can often quote it for free.</p>
         <div class="hero__ctas">
-          <a class="btn btn--primary" href="/contact/">Request an Estimate</a>
-          <a class="btn btn--outline-dark" href="{{ site.reviewUrl }}" target="_blank" rel="noopener noreferrer">Read Our Reviews</a>
+          <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Request an Estimate</a>
+          <a class="btn btn--outline" href="{{ site.reviewUrl }}" target="_blank" rel="noopener noreferrer">Read Our Reviews</a>
         </div>
       </div>
     </section>
