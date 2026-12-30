@@ -105,6 +105,10 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
 
+## Completed task (2026-12-30, live): one official web address
+
+- Pages, sitemap, and robots.txt named www.renandash.com as the official address, but Netlify redirects www to renandash.com. All now say `https://renandash.com`, set in `src/_data/site.js` and `robots.txt`.
+
 ## Completed task (2026-12-29, live): phone menu width
 
 - The top menu was wider than phone screens, so pages could slide sideways and showed a light strip on the right. On screens 600px and narrower the menu now fits the screen width. Computer view unchanged.

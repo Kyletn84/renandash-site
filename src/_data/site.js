@@ -4,7 +4,7 @@ module.exports = {
   phoneDisplay: "(920) 241-6622",
   phoneHref: "tel:19202416622",
   email: "Kyle@RenAndAsh.com",
-  url: "https://www.renandash.com",
+  url: "https://renandash.com",
   reviewUrl: "https://g.page/r/CSNAzEmvCaynEBM/review",
   hours: "Monday–Friday: 8:00 AM – 5:00 PM",
   hoursNote: "Evenings and weekends available by appointment.",
