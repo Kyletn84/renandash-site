@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Service Area | Ren & Ash Home Co."
-description: "Ren & Ash Home Co. serves Green Bay, WI and 16 neighboring communities across Brown, Outagamie, Shawano, Oconto, and Kewaunee counties."
+description: "Ren & Ash Home Co. serves Green Bay, WI and 17 neighboring communities across Brown, Outagamie, Shawano, Oconto, and Kewaunee counties."
 permalink: /service-area/
 breadcrumbs:
   - name: Home
@@ -18,12 +18,7 @@ breadcrumbs:
 
     <section class="service-map">
       <div class="service-map__inner">
-        <iframe
-          class="service-map__iframe"
-          title="Ren & Ash Home Co. service area map"
-          src="https://www.google.com/maps/d/embed?mid=1H6Elp1HOLo3HFNWYIIXsq-ihAHyLt8Y"
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
+        {% include "service-area-map.svg" %}
       </div>
     </section>
 
@@ -35,14 +30,14 @@ breadcrumbs:
           <li><a class="service-card" href="/service-area/{{ city.slug }}/">{{ city.name }}</a></li>
           {% endfor %}
         </ul>
-        <p class="section-intro" style="margin-top: 2.5rem;">We also regularly serve Allouez, Bellevue, Ledgeview, Lawrence, Suamico, Hobart, Pulaski, Seymour, Bonduel, Luxemburg, Oconto Falls, and New Franken. Don't see your town? Reach out — chances are we cover it.</p>
+        <p class="section-intro" style="margin-top: 2.5rem;">We also regularly serve Allouez, Bellevue, Ledgeview, Lawrence, Suamico, Hobart, Pulaski, Seymour, Bonduel, Luxemburg, Oconto Falls, New Franken, and Denmark. Don't see your town? Reach out — chances are we cover it.</p>
       </div>
     </section>
 
     <section class="cta-band">
       <div class="cta-band__inner">
         <h2 class="cta-band__title">Ready to Get Started?</h2>
-        <p class="cta-band__desc">Proudly serving Green Bay and 16 neighboring communities.</p>
+        <p class="cta-band__desc">Proudly serving Green Bay and 17 neighboring communities.</p>
         <div class="hero__ctas">
           <a class="btn btn--primary cta-band__btn-primary" href="/contact/">Request an Estimate</a>
           <a class="btn btn--outline" href="{{ site.phoneHref }}">Call {{ site.phoneDisplay }}</a>

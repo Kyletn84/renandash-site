@@ -35,7 +35,8 @@ module.exports = {
     "Bonduel",
     "Luxemburg",
     "Oconto Falls",
-    "New Franken"
+    "New Franken",
+    "Denmark"
   ],
   serviceAreaCounties: ["Brown County", "Outagamie County", "Shawano County", "Oconto County", "Kewaunee County"]
 };

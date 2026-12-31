@@ -671,17 +671,68 @@ a.service-card:focus {
 }
 
 .service-map__inner {
-  max-width: var(--max-width);
+  max-width: 860px;
   margin: 0 auto;
 }
 
-.service-map__iframe {
+.map {
   display: block;
   width: 100%;
-  min-height: 420px;
-  border: none;
+  height: auto;
   border-radius: 4px;
+  border-top: 3px solid var(--color-burnt-orange);
   box-shadow: 0 1px 3px rgba(10, 31, 54, 0.12);
+}
+
+.map__water {
+  fill: #c9dae6;
+}
+
+.map__land {
+  fill: var(--color-white);
+  stroke: #d5d9dd;
+  stroke-width: 1.5;
+}
+
+.map__area {
+  fill: var(--color-burnt-orange);
+  fill-opacity: 0.16;
+  stroke: var(--color-burnt-orange);
+  stroke-width: 5;
+}
+
+.map text {
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  fill: var(--color-navy);
+}
+
+.map .map__water-label {
+  font-size: 22px;
+  font-weight: 500;
+  font-style: italic;
+  fill: #4a6b85;
+}
+
+.map__town circle {
+  fill: var(--color-navy);
+}
+
+.map .map__town--main text {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+a.map__town:hover,
+a.map__town:focus {
+  text-decoration: none;
+}
+
+a.map__town:hover text,
+a.map__town:focus text {
+  fill: var(--color-burnt-orange);
 }
 
 /* Contact details */
@@ -880,6 +931,19 @@ a.service-card:focus {
 }
 
 @media (max-width: 600px) {
+  .map text {
+    font-size: 40px;
+  }
+
+  .map .map__town--main text {
+    font-size: 50px;
+  }
+
+  .map .map__water-label,
+  .map__town--minor text {
+    display: none;
+  }
+
   .project__photos,
   .project__photos--3 {
     grid-template-columns: 1fr;

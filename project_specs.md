@@ -8,7 +8,7 @@ A marketing/lead-generation website for Ren & Ash Home Co., a handyman/home repa
 - List services offered
 - Build trust (licensed/insured, reviews, owner story)
 - Get visitors to request an estimate — by phone, email, or the online quote-request form
-- Show the service area (Green Bay + 16 neighboring communities)
+- Show the service area (Green Bay + 17 neighboring communities)
 
 There is no login, no user accounts, and no e-commerce — it's a static informational site with one conversion goal: get a lead to reach out.
 
@@ -104,6 +104,17 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 - [ ] Search Console + Bing Webmaster Tools verified (joint Kyle/Claude step — needs live deployed site first)
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
+
+## Completed task (2026-12-31, live): new service area map
+
+- **Replace the embedded Google map** on `/service-area/` with a custom map in brand colors (navy, orange, off-white), built into the site as a drawing (SVG). No Google header, personal name, or profile photo.
+- **Shows:** Northeast Wisconsin only, the bay of Green Bay, the service area shaded in orange, and all 18 towns from the service area list (Denmark added 2026-12-31) placed at their real map locations. No home base marker, since the business is based in Pulaski (Kyle, 2026-12-31).
+- **Links:** the 5 towns that have pages are clickable, but look the same as the rest (no underlines).
+- **Phones:** labels stay readable, and the full town list also appears as text.
+- **Boundary:** drawn to include every listed town. The current outline appears to leave out Luxemburg and possibly New Franken.
+- **Sources:** town locations and county/shoreline shapes from public government map data. No API key, no cost, no outside service.
+
+**Done when:** all 18 towns are inside the boundary and in the right place, links work, map checked at desktop and phone width, Kyle approves the preview, confirmed live.
 
 ## Completed task (2026-12-30, live): project Gallery
 
