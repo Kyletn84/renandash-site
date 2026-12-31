@@ -2,7 +2,7 @@
 
 ## What the app does and who uses it
 
-A marketing/lead-generation website for Ren & Ash Home Co., a handyman/home repair business in Green Bay, WI, owned/operated by Kyle Novak. Visitors are local homeowners looking for small home repair and maintenance help. The site's job is to:
+A marketing/lead-generation website for Ren & Ash Home Co., a handyman/home repair business based in Pulaski, WI and mainly serving the Green Bay area, owned/operated by Kyle Novak. Visitors are local homeowners looking for small home repair and maintenance help. The site's job is to:
 
 - Explain who Ren & Ash is and what they do
 - List services offered
@@ -104,6 +104,10 @@ Goal: rank in the local map-pack and organic results for "handyman near me" / "[
 - [ ] Search Console + Bing Webmaster Tools verified (joint Kyle/Claude step — needs live deployed site first)
 
 Note: Node.js had to be installed to run the Eleventy build. `winget`'s admin (UAC) elevation got stuck (spawned in a non-interactive session with no way to click "Yes"), so a portable, no-admin Node.js install was used instead, at `C:\Users\novak\AppData\Local\nodejs-portable\`. This is fine for building locally but isn't on system PATH — see CLAUDE.md for how to invoke it.
+
+## Completed task (2026-12-31, live): honest location wording
+
+- The business is based in **Pulaski, WI** and mainly serves Green Bay and nearby communities. The site says it *serves* Green Bay, never that it is *based* there. Structured data uses Pulaski (town only, no street address).
 
 ## Completed task (2026-12-31, live): new service area map
 

@@ -936,7 +936,11 @@ a.map__town:focus text {
   }
 
   .map .map__town--main text {
-    font-size: 50px;
+    font-size: 42px;
+  }
+
+  .map__town--luxemburg text {
+    transform: translateY(-28px);
   }
 
   .map .map__water-label,

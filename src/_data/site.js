@@ -16,7 +16,7 @@ module.exports = {
   licenseDesc: "Licensed contractor in Wisconsin",
   owner: "Kyle Novak",
   ownerTitle: "Owner/Operator",
-  addressLocality: "Green Bay",
+  addressLocality: "Pulaski",
   addressRegion: "WI",
   serviceAreaTowns: [
     "Green Bay",

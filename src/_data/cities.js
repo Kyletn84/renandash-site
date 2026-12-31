@@ -6,7 +6,7 @@ module.exports = [
     metaTitle: "Handyman Services in Green Bay, WI | Ren & Ash Home Co.",
     metaDescription: "Licensed, insured handyman serving Green Bay, WI for drywall repair, painting, gutter cleaning, and general home maintenance.",
     h1: "Handyman Services in Green Bay, Wisconsin",
-    intro: "Green Bay is home base for Ren & Ash Home Co. — we're based here, and it's where most of our calls come from.",
+    intro: "Green Bay is at the heart of our service area, and it's where most of our calls come from.",
     body: [
       "Green Bay's housing stock spans everything from century-old homes in the established neighborhoods near downtown to newer construction further out, and each brings its own maintenance needs. Older homes tend to need more attention to drywall, trim, and plumbing fixtures that have been patched over the years; newer builds tend to generate more punch-list-style items and light installations. Either way, it's the kind of steady, varied work our business is built around.",
       "We're licensed and insured to work throughout the city, and Green Bay's mix of lakefront-adjacent neighborhoods, historic districts, and everyday residential streets around Lambeau Field and downtown all fall within our regular service area — not an add-on trip.",
@@ -74,12 +74,12 @@ module.exports = [
     metaTitle: "Handyman Services in Shawano, WI | Ren & Ash Home Co.",
     metaDescription: "Licensed, insured handyman serving Shawano, WI — deck and fence repair, gutter cleaning, and general home maintenance near Shawano Lake.",
     h1: "Handyman Services in Shawano, Wisconsin",
-    intro: "Shawano is a bit further out from our Green Bay base — about 35–40 minutes northwest — but it's within our regular service area, not a special-trip exception.",
+    intro: "Shawano is within our regular service area, not a special trip.",
     body: [
       "As the county seat of Shawano County and a lake community centered around Shawano Lake, the area has a mix of year-round homes and seasonal or lake properties, both of which come with their own maintenance patterns. Lake and seasonal properties in particular tend to need deck repair, fence work, and gutter cleaning attention after months of lighter use, along with general upkeep to get a place ready for the season.",
       "For year-round Shawano homeowners, the maintenance needs are the same as anywhere else in our service area — drywall, painting, plumbing fixtures, and the general honey-do list that builds up over time.",
       "We're licensed and insured to work in Shawano and the surrounding area. We can quote many jobs free from photos, which saves a drive. If we need to visit first, an on-site estimate is $99, credited to your total if you book the work.",
-      "If you're in Shawano and have a project or repair that needs attention, reach out — we regularly make the trip up from Green Bay and we're happy to talk through scheduling."
+      "If you're in Shawano and have a project or repair that needs attention, reach out — we're regularly in the Shawano area and happy to talk through scheduling."
     ],
     relatedServices: ["deck-repair", "fence-repair", "gutter-cleaning"],
     relatedCities: ["green-bay", "howard", "de-pere"]
